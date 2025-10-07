@@ -1,0 +1,64 @@
+/* reset / dasar */
+* { box-sizing: border-box; }
+body { font-family: Arial, Verdana, sans-serif; margin: 20px; }
+
+/* pembungkus */
+#wrapper { width: 600px; margin: 0 auto; }
+
+/* hilangkan bullet dan padding default */
+#menu ul { margin: 0; padding: 0; list-style: none; }
+
+/* menu utama: sejajarkan horizontal */
+#menu > ul > li {
+  float: left;
+  position: relative;
+  margin-right: 4px; /* jarak antar item */
+}
+
+/* link menu (utama & submenu dasar) */
+#menu a {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+  padding: 6px 14px;
+  background: #000;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+/* tampilan item aktif */
+#menu li.active > a { background: #000; font-weight: 700; }
+
+/* hover menu utama */
+#menu > ul > li > a:hover { background: #666; }
+
+/* submenu: sembunyikan dan posisikan absolut di bawah parent */
+#menu .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 140px;
+  margin: 0;
+  padding: 0;
+  z-index: 999; /* pastikan di atas elemen lain */
+}
+
+/* item di dalam submenu jadi vertikal */
+#menu .submenu li { float: none; }
+
+/* style link submenu (ukuran lebih kecil seperti contoh) */
+#menu .submenu a {
+  background: #3b3b3b;
+  font-size: 12px;
+  padding: 6px 10px;
+}
+
+/* tampilkan submenu saat hover pada parent li */
+#menu li:hover > .submenu { display: block; }
+
+/* hover pada item submenu */
+#menu .submenu li a:hover { background: #666; }
+
+/* bersihkan float setelah menu */
+#menu::after { content: ""; display: table; clear: both; }

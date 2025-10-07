@@ -1,0 +1,29 @@
+body {
+    background: url(felisa.jpg) no-repeat;
+    background-size: cover;
+    font-family: Georgia;
+}
+
+h1 {
+    background-color: purple;
+    text-align: center;
+    color: white;
+}
+
+h2 {
+    color: red;
+    font-size: 25px;
+}
+
+p {
+    margin-left: 50px;
+    color: rgb(255, 251, 0);
+    font-size: 24px;
+}
+/* Atur gaya khusus untuk biodata */
+        ul {
+            font-family: "Comic Sans MS", cursive; /* gaya font lucu */
+            color: deeppink; /* warna teks */
+            font-size: 18px; /* ukuran huruf */
+            list-style-type: "🌸 "; /* ganti bullet jadi bunga */
+        }
